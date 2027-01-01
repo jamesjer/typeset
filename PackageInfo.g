@@ -86,6 +86,7 @@ Dependencies := rec(
   GAP := ">= 4.13",
   NeededOtherPackages := [ ],
   SuggestedOtherPackages := [["digraphs", ">=1.5.0"],],
+  TestPackages := [["ctbllib", ">=1.0"]],
   NeededSystemPackages := rec( Ubuntu := [["dot2tex"],  ["preview-latex-style"], ["texlive-pictures"]] ),
   ExternalConditions := [["dot2tex must be installed", "https://dot2tex.readthedocs.io/en/latest/installation_guide.html"]],
 ),
